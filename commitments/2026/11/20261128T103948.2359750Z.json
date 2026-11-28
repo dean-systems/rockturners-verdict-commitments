@@ -1,0 +1,39 @@
+{
+  "algorithm": "sha256-merkle-v1",
+  "claim_at": "2026-11-28T09:00:06.3867410Z",
+  "committed_at": "2026-11-28T10:39:48.2359750Z",
+  "completed_at": "2026-11-28T10:29:52.0809430Z",
+  "date": "2026-11-28",
+  "leaf_count": 259,
+  "root_hex": "ffe8e03d93e76e1dbfb988a7ec184d6103aab6171430b3a5edf816d04cb4890e",
+  "scope": {
+    "exclusions": "none",
+    "scan_ids": [
+      "2069b974-6a84-4fa7-ae46-92ae484fe079",
+      "332ca006-a9c3-435b-9f48-44a9665aa1e9",
+      "372e37b2-35e2-418d-a30b-b3fb8a79b932",
+      "41740366-fc91-4986-a2a9-044f98b828eb",
+      "42d9f322-eb29-4e1e-b66c-3350241a6070",
+      "a341a54b-612b-4041-9ea6-811212afc405",
+      "b0044bc8-2c32-45e5-94c8-1225f190a226",
+      "c086851c-5dfe-498e-81f5-dab3e6c0fafa",
+      "c844ea0e-e839-4737-9d92-5acca3bfe135",
+      "d73fc473-c8a0-41d3-8a9b-a05f06ad963e"
+    ],
+    "scans_in_flight": 0,
+    "scans_stopped_by_watchdog": 0,
+    "strategy_ids": [
+      "05925adb-5c9f-4c7a-ad14-f56800a21e61",
+      "0cd59522-89a9-43f7-b634-4d7c488ed0ea",
+      "12ed0d71-694a-46fb-80c9-73b1eec2d5a4",
+      "1d1fed8a-177f-4d13-ad5a-5f3a61cce6f9",
+      "23dcd218-ea06-4628-bd2c-3f300798c190",
+      "4419bd57-fc1b-4fec-a44f-5b2dc09747d9",
+      "8245c727-2384-4753-9c59-69f30f9c8d92",
+      "b0d895ac-f90a-4fad-b9a3-8151a325bb0e",
+      "e0023144-fb8b-43e2-95ff-208aef2ad241",
+      "ff643a96-f123-4ac4-8b2d-7f144ca54da0"
+    ],
+    "ticker_count": 223
+  }
+}
